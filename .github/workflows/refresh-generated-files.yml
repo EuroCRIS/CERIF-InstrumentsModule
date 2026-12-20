@@ -40,8 +40,8 @@ jobs:
           git commit -m ":rocket: adding generated files" || exit 0
       - name: Push
         uses: ad-m/github-push-action@master
-        working-directory: CERIF-InstrumentsModule
         with:
+          working-directory: CERIF-InstrumentsModule
           github_token: ${{ secrets.GITHUB_TOKEN }}
           branch: ${{ github.ref_name }}
       - name: Deploy to server
