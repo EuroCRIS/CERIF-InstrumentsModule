@@ -26,8 +26,9 @@ jobs:
           distribution: temurin
           java-version: 25
       - name: Process Diagrams
-        working-directory: CERIF-InstrumentsModule
-        run: ../CERIF-Core/tools/generate-diagrams.sh
+        run: |
+          cd CERIF-InstrumentsModule
+          ../CERIF-Core/tools/generate-diagrams.sh
       - name: Generate OWL file
         working-directory: CERIF-InstrumentsModule
         run: ../CERIF-Core/tools/compile-owl-tool-and-run-it.sh
